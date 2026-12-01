@@ -1,0 +1,156 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel&family=Lancelot&display=swap');
+
+body{
+    margin:0;
+    min-height: 100vh;
+    background:#0d0100;
+    color:whitesmoke;
+    font-family: "Cinzel", serif;
+    font-size: 18px;
+    line-height: 2.5;
+}
+
+body::before,
+body::after{
+    content:"";
+    position: fixed;
+    left:-5%;
+    right:-5%;
+    bottom:-10vh;
+    z-index:-1;
+    transform-origin: bottom;
+    filter:blur(18px);
+}
+
+body::before{
+     height: 100vh;
+  background:
+    radial-gradient(ellipse 16% 70% at 4% 100%, #ff8a00, #e03000 50%, transparent),
+    radial-gradient(ellipse 14% 85% at 16% 100%, #ff8a00, #e03000 50%, transparent),
+    radial-gradient(ellipse 16% 60% at 28% 100%, #ff8a00, #e03000 50%, transparent),
+    radial-gradient(ellipse 15% 90% at 41% 100%, #ff8a00, #e03000 50%, transparent),
+    radial-gradient(ellipse 14% 65% at 54% 100%, #ff8a00, #e03000 50%, transparent),
+    radial-gradient(ellipse 16% 88% at 66% 100%, #ff8a00, #e03000 50%, transparent),
+    radial-gradient(ellipse 15% 62% at 79% 100%, #ff8a00, #e03000 50%, transparent),
+    radial-gradient(ellipse 16% 80% at 91% 100%, #ff8a00, #e03000 50%, transparent),
+    radial-gradient(ellipse 80% 35% at 50% 100%, rgba(255, 60, 0, 0.7), transparent);
+  animation: flicker 1.5s ease-in-out infinite alternate;
+}
+
+body::after{
+     height: 90vh;
+  background:
+    radial-gradient(ellipse 10% 45% at 10% 100%, #fff3a0, #ffb000 40%, transparent),
+    radial-gradient(ellipse 9% 55% at 22% 100%, #fff3a0, #ffb000 40%, transparent),
+    radial-gradient(ellipse 10% 40% at 35% 100%, #fff3a0, #ffb000 40%, transparent),
+    radial-gradient(ellipse 9% 58% at 47% 100%, #fff3a0, #ffb000 40%, transparent),
+    radial-gradient(ellipse 10% 42% at 60% 100%, #fff3a0, #ffb000 40%, transparent),
+    radial-gradient(ellipse 9% 55% at 72% 100%, #fff3a0, #ffb000 40%, transparent),
+    radial-gradient(ellipse 10% 44% at 85% 100%, #fff3a0, #ffb000 40%, transparent),
+    radial-gradient(ellipse 9% 50% at 96% 100%, #fff3a0, #ffb000 40%, transparent);
+  animation: flicker2 .5s ease-in-out infinite alternate;
+}
+
+@keyframes flicker{
+    0%   { transform: scaleY(0.9) translateX(-1%); }
+  50%  { transform: scaleY(1.05) translateX(1%); }
+  100% { transform: scaleY(0.95) translateX(0); }
+}
+
+header{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap:wrap;
+    gap:10px;
+    padding:15px,60px;
+    background:rgba(0,0,0,0.5);
+    border-bottom:5px double #ff4500;
+}
+
+.logo{
+    color:whitesmoke;
+    font-size:50px;
+    margin-left:30px;
+    padding-bottom:1.5px;
+    text-decoration: none;
+}
+
+nav a{
+    color:whitesmoke;
+    font-size: 22px;
+    margin-left:30px;
+    margin-right:30px;
+    padding-bottom: 10px;
+    text-decoration: none;
+
+}
+
+nav a:hover{
+    color:#ffb000;
+}
+
+nav a.current{
+    border-bottom: 2px solid #ff4500;
+}
+
+h1{
+    font-family: 'cinzel', serif;
+    font-weight: normal;
+    font-size: 50px;
+    text-align: center;
+    letter-spacing: 2px;
+    margin:30px 20px 10px;
+}
+
+h2{
+    font-family: 'cinzel' serif;
+    font-weight: normal;
+    font-size: 40px;
+    margin-top:0;
+    text-align: center;
+    color:#FF4500;
+}
+
+.text{
+    max-width:900px;
+    margin:30px auto;
+    padding:20px;
+    background: rgba(0,0,0,.6);
+    border-radius: 2%;
+}
+
+.video{
+    max-width:900px;
+    margin:30px auto;
+    padding:20px;
+    background: rgba(0,0,0,0.5);
+    border-radius: 1%;
+}
+
+.infographic{
+    max-width:1200px;
+    margin:10px auto;
+    padding:15px;
+    background: rgba(0,0,0,0.5);
+    border-radius: 8px;
+}
+
+.text a {
+    color:#ffb000;
+}
+
+.text a:hover{
+    color:#ff4500;
+}
+
+iframe{
+    width:100%;
+    aspect-ratio: 16/9;
+    border:none;
+}
+
+img{
+    max-width:100%;
+    height:auto;
+}
