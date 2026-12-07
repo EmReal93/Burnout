@@ -5,9 +5,6 @@ body{
     min-height: 100vh;
     background:#0d0100;
     color:whitesmoke;
-    font-family: "Cinzel", serif;
-    font-size: 18px;
-    line-height: 2.5;
 }
 
 body::before,
